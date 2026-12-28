@@ -65,7 +65,7 @@ models:
           aggregation — the filter lives in the AVG, so total_job_postings still
           counts every job); null when none qualify.
 
-  - name: dim_skill
+  - name: dim_skills
     description: One row per skill; the seed provides the taxonomy, the data provides the counts.
     columns:
       - name: skill_id
