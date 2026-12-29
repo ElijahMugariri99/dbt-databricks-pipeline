@@ -49,4 +49,4 @@ parsed AS (
 )
 
 SELECT *
-FROM cleaned;
+FROM cleaned
