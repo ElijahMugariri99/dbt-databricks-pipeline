@@ -120,3 +120,12 @@ models:
                 field: skill_id
       - name: skill_keyword
         description: Raw skill keyword, trimmed upstream.
+
+  - name: top_paying_job_skills
+    description: Q2 — skill frequency among the top payers; a mart built on a mart.
+    columns:
+      - name: skill_id
+        description: One row per skill observed in the top-paying set.
+        data_tests:
+          - not_null
+          - unique
